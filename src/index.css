@@ -1,0 +1,73 @@
+/* Tino Rangatiratanga theme — Māori flag colours
+   Black (Te Korekore) = potential being
+   Red (Te Whai Ao) = coming into being
+   White (Te Ao Mārama) = the realm of being and light
+*/
+:root {
+  --color-black: #000000;
+  --color-red: #D50000;
+  --color-white: #FFFFFF;
+  --color-red-dark: #a00000;
+  --color-gray: #1a1a1a;
+  --color-gray-light: #2d2d2d;
+
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--color-white);
+  background-color: var(--color-black);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--color-red);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+a:hover {
+  color: var(--color-white);
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  margin-top: 0;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: 2px solid var(--color-white);
+  background: transparent;
+  color: var(--color-white);
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+button:hover {
+  background: var(--color-white);
+  color: var(--color-black);
+}
+button.primary {
+  background: var(--color-red);
+  border-color: var(--color-red);
+  color: var(--color-white);
+}
+button.primary:hover {
+  background: var(--color-red-dark);
+  border-color: var(--color-red-dark);
+  color: var(--color-white);
+}
